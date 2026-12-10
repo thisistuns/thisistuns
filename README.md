@@ -1,28 +1,12 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi!+👋;I'm+Tuns!;Full-Stack+Developer;Building+Digital+Products" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi,+I'm+Tuns+👋" />
 </h1>
 
-<h3 align="center">Full-Stack Developer | Mobile & AI 🇻🇳</h3>
+<h3 align="center">Software Engineer & Product Builder 🇻🇳</h3>
 
-<br/>
-
-<div align="center">
-
-🚀 Building <strong>SaaS, Mobile Apps & AI-powered Products</strong>
-
-💻 Working with <strong>TypeScript, Next.js, Node.js, Flutter & Swift</strong>
-
-🤖 Experienced in <strong>LLM Integration, RAG & Automation</strong>
-
-☁️ Deploying with <strong>Docker, Cloudflare Workers & GitHub Actions</strong>
-
-📱 Creator of <a href="https://apps.apple.com/vn/app/id6837642473">Ốc Nhớ</a> & <a href="https://apps.apple.com/vn/app/id6839961843">UTU Tử Vi</a>
-
-💬 Open to <strong>Product Development & Collaboration</strong>
-
-</div>
-
-<br/>
+<p align="center">
+  Building scalable systems and meaningful digital products.
+</p>
 
 <div align="center">
   <a href="mailto:anhtuansccc@gmail.com">
